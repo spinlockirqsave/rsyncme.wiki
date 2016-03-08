@@ -5,7 +5,9 @@ rsyncme is a simple rsync algorithm implementation based on Tridgell A., "Effici
 
 
 ## Roadmap
-``
+
+```
+
 version     description
 
 0.1.1       Added cmocka support for testing.
@@ -15,7 +17,9 @@ version     description
             possible to implement remote synchronization in version 0.1.3 alpha.
 
 0.1.3       Remote synchronization.
-``
+
+```
+
 
 
 ## Download, build, install
