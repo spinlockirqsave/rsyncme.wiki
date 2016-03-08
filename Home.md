@@ -52,4 +52,4 @@ Mirror:             [http://github.com/spinlockirqsave/rsyncme](http://github.co
 
 ### Main developer
 
-Piotr Gregor <piotrek.gregor at gmail.com>
+Piotr Gregor < piotrek.gregor at gmail.com >
