@@ -1,6 +1,7 @@
 # rsyncme
 
 rsyncme is a simple rsync algorithm implementation based on Tridgell A., "Efficient Algorithms for Sorting and Synchronization", 1999. Main features of this implementation should be simplicity of use and being 100% bug-free.
+Project is in alpha version as of now, while we are heading to first beta release 1.0.0.
 
 
 
@@ -17,6 +18,8 @@ version     description
             possible to implement remote synchronization in version 0.1.3 alpha.
 
 0.1.3       Remote synchronization.
+
+1.0.0       First beta release.
 
 ```
 
