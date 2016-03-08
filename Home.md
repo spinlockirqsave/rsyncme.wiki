@@ -46,3 +46,8 @@ Please read the [README](https://bitbucket.org/piotrgregor/rsyncme) file for det
 
 Project website:    [https://bitbucket.org/piotrgregor/rsyncme](https://bitbucket.org/piotrgregor/rsyncme)
 
+
+
+### Main developer
+
+Piotr Gregor <piotrek.gregor at gmail.com>
