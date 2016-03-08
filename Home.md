@@ -1,42 +1,41 @@
-# Welcome
+# rsyncme
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
-
-## Wiki features
-
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
-
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
-
-Go ahead and try:
-
-```
-$ git clone https://piotrgregor@bitbucket.org/piotrgregor/rsyncme.git/wiki
-```
-
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
+rsyncme is a simple rsync algorithm implementation based on Tridgell A., "Efficient Algorithms for Sorting and Synchronization", 1999. Main features of this implementation should be simplicity of use and being 100% bug-free.
 
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
 
-[Pygments]: http://pygments.org/
+# Roadmap
+
+version     description
+0.1.1       Added cmocka support for testing.
+0.1.2       Current version is 0.1.2 alpha. The main goal to complete in this version
+            is local synchronization. After this is implemented and tested then it is
+            possible to implement remote synchronization in version 0.1.3 alpha.
+0.1.3       Remote synchronization.
 
 
-Here's an example of some Python code:
+
+## Download, build, install
+
+In simplest form
 
 ```
-#!python
+$ git clone https://piotrgregor@bitbucket.org/piotrgregor/rsyncme.git
+$ cd rsyncme/src
+$ make
 
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
++ OPTIONAL
+
+$ make test
+$ make test-check
+
 ```
+Please read the [README](https://bitbucket.org/piotrgregor/rsyncme) file for details.
 
 
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
+
+## Quick links
 
 
-Have fun!
+Project website:    [https://bitbucket.org/piotrgregor/rsyncme](https://bitbucket.org/piotrgregor/rsyncme)
+
