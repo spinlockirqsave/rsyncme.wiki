@@ -45,7 +45,8 @@ Please read the [README](https://bitbucket.org/piotrgregor/rsyncme) file for det
 
 
 Project website:    [https://bitbucket.org/piotrgregor/rsyncme](https://bitbucket.org/piotrgregor/rsyncme)
-mirror:             [http://github.com/spinlockirqsave/rsyncme](http://github.com/spinlockirqsave/rsyncme)
+
+Mirror:             [http://github.com/spinlockirqsave/rsyncme](http://github.com/spinlockirqsave/rsyncme)
 
 
 
