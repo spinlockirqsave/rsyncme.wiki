@@ -42,7 +42,7 @@ version     description
 In simplest form
 
 ```
-$ git clone https://piotrgregor@bitbucket.org/piotrgregor/rsyncme.git
+$ git clone --recursive https://piotrgregor@bitbucket.org/piotrgregor/rsyncme.git
 $ cd rsyncme/src
 $ make
 
@@ -59,9 +59,10 @@ Please read the [README](https://bitbucket.org/piotrgregor/rsyncme) file for det
 ## Quick links
 
 
-Project website:    [https://bitbucket.org/piotrgregor/rsyncme](https://bitbucket.org/piotrgregor/rsyncme)
+Project website: [https://bitbucket.org/piotrgregor/rsyncme/wiki/Home](https://bitbucket.org/piotrgregor/rsyncme/wiki/Home)
+Project source:  [https://bitbucket.org/piotrgregor/rsyncme](https://bitbucket.org/piotrgregor/rsyncme)
 
-Mirror:             [http://github.com/spinlockirqsave/rsyncme](http://github.com/spinlockirqsave/rsyncme)
+Mirror: [http://github.com/spinlockirqsave/rsyncme](http://github.com/spinlockirqsave/rsyncme)
 
 
 
