@@ -59,11 +59,10 @@ Please read the [README](https://bitbucket.org/piotrgregor/rsyncme) file for det
 ## Quick links
 
 
-Project website: [https://bitbucket.org/piotrgregor/rsyncme/wiki/Home](https://bitbucket.org/piotrgregor/rsyncme/wiki/Home)
+Project website: [https://bitbucket.org/piotrgregor/rsyncme](https://bitbucket.org/piotrgregor/rsyncme)
 
-Project source:  [https://bitbucket.org/piotrgregor/rsyncme](https://bitbucket.org/piotrgregor/rsyncme)
 
-Mirror: [https://github.com/spinlockirqsave/rsyncme/blob/master/Home.md](https://github.com/spinlockirqsave/rsyncme/blob/master/Home.md)
+Mirror: [https://github.com/spinlockirqsave/rsyncme/wiki](https://github.com/spinlockirqsave/rsyncme/wiki)
 
 
 
