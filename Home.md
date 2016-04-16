@@ -1,3 +1,5 @@
+![frog1.png](https://bitbucket.org/repo/5rMo5j/images/123182106-frog1.png)
+
 # rsyncme
 
 rsyncme is a simple rsync algorithm implementation based on Tridgell A., "Efficient Algorithms for Sorting and Synchronization", 1999. Main features of this implementation should be simplicity of use and being 100% bug-free.
