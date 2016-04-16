@@ -52,7 +52,7 @@ $ make test
 $ make test-check
 
 ```
-Please read the [README](https://bitbucket.org/piotrgregor/rsyncme) file for details.
+Please read the [README](https://bitbucket.org/piotrgregor/rsyncme/overview) file for details.
 
 
 
