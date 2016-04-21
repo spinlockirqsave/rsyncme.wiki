@@ -79,4 +79,4 @@ Piotr Gregor < piotrek.gregor at gmail.com >
 
 ### Want to help?
 
-[https://www.gofundme.com/rsyncme](gofundme.com/rsyncme)
+[gofundme.com/rsyncme](https://www.gofundme.com/rsyncme)
