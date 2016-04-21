@@ -67,11 +67,9 @@ Project website: [https://bitbucket.org/piotrgregor/rsyncme](https://bitbucket.o
 Mirror: [https://github.com/spinlockirqsave/rsyncme/wiki](https://github.com/spinlockirqsave/rsyncme/wiki)
 
 
-
 ### Notes
 
 Should you have any questions about this project, any needs or suggestions of improvements, please do let me know by sending an email to <piotrek.gregor at gmail.com> and prefixing topic with 'rsyncme'. I am always more than happy to get this feedback.
-
 
 
 ### Author
