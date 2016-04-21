@@ -1,3 +1,5 @@
+![frog1.png](https://bitbucket.org/repo/5rMo5j/images/123182106-frog1.png)
+
 # rsyncme
 
 rsyncme is a simple rsync algorithm implementation based on Tridgell A., "Efficient Algorithms for Sorting and Synchronization", 1999. Main features of this implementation should be simplicity of use and being 100% bug-free.
@@ -66,6 +68,17 @@ Mirror: [https://github.com/spinlockirqsave/rsyncme/wiki](https://github.com/spi
 
 
 
-### Main developer
+### Notes
+
+Should you have any questions about this project, any needs or suggestions of improvements, please do let me know by sending an email to <piotrek.gregor at gmail.com> and prefixing topic with 'rsyncme'. I am always more than happy to get this feedback.
+
+
+
+### Author
 
 Piotr Gregor < piotrek.gregor at gmail.com >
+
+
+### Want to help?
+
+[https://www.gofundme.com/rsyncme](gofundme.com/rsyncme)
