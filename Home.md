@@ -58,6 +58,11 @@ Please read the [README](https://bitbucket.org/piotrgregor/rsyncme/overview) fil
 
 
 
+## Online documentation
+
+[doc](https://s3-us-west-2.amazonaws.com/rsyncme/rsyncme_online_doc.html)
+
+
 ## Quick links
 
 
