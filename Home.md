@@ -1,87 +1,9 @@
 ![frog1.png](https://bitbucket.org/repo/5rMo5j/images/123182106-frog1.png)
 
-# rsyncme
+# rsyncme #
 
-rsyncme is a simple rsync algorithm implementation based on Tridgell A., "Efficient Algorithms for Sorting and Synchronization", 1999. Main features of this implementation should be simplicity of use and being 100% bug-free.
-Project is in alpha version as of now, while we are heading to first beta release 0.2.0.
+Wiki content
 
+[Overview](https://bitbucket.org/piotrgregor/rsyncme/wiki/Home) | 
+[Documentation](https://bitbucket.org/piotrgregor/rsyncme/wiki/Documentation)
 
-
-## Roadmap
-
-```
-
-version     description
-
-0.1.1       Added cmocka support for testing.
-
-0.1.2       Current version is 0.1.2. The main goal to complete in this version
-            is local synchronization. After this is implemented and white-box tested then it is
-            possible to implement remote synchronization in version 0.1.3.
-
-0.1.3       Remote synchronization.
-
-0.1.4       White-box testing of 0.1.3.
-
-0.1.5       Regression testing.
-
-0.1.6       Integration testing.
-
-...
-
-0.2.0       First beta release.
-
-...
-
-1.0.0       First GA (public) release.
-
-```
-
-
-
-## Download, build, install
-
-In simplest form
-
-```
-$ git clone --recursive https://piotrgregor@bitbucket.org/piotrgregor/rsyncme.git
-$ cd rsyncme/src
-$ make
-
-+ OPTIONAL
-
-$ make test
-$ make test-check
-
-```
-Please read the [README](https://bitbucket.org/piotrgregor/rsyncme/overview) file for details.
-
-
-
-## Online documentation
-
-[doc](https://s3-us-west-2.amazonaws.com/rsyncme/rsyncme_online_doc.html)
-
-
-## Quick links
-
-
-Project website: [https://bitbucket.org/piotrgregor/rsyncme](https://bitbucket.org/piotrgregor/rsyncme)
-
-
-Mirror: [https://github.com/spinlockirqsave/rsyncme/wiki](https://github.com/spinlockirqsave/rsyncme/wiki)
-
-
-### Notes
-
-Should you have any questions about this project, any needs or suggestions of improvements, please do let me know by sending an email to <piotrek.gregor at gmail.com> and prefixing topic with 'rsyncme'. I am always more than happy to get this feedback.
-
-
-### Author
-
-Piotr Gregor < piotrek.gregor at gmail.com >
-
-
-### Want to help?
-
-[gofundme.com/rsyncme](https://www.gofundme.com/rsyncme)
