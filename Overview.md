@@ -1,4 +1,4 @@
-![frog1.png](https://bitbucket.org/repo/5rMo5j/images/123182106-frog1.png)
+![rsyncme.jpg](https://bitbucket.org/repo/5rMo5j/images/3231674630-rsyncme.jpg)
 
 # rsyncme
 
