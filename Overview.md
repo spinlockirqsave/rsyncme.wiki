@@ -2,7 +2,7 @@
 
 # rsyncme
 
-rsyncme is a simple rsync algorithm implementation based on Tridgell A., "Efficient Algorithms for Sorting and Synchronization", 1999. Main features of this implementation should be simplicity of use and being 100% bug-free.
+rsyncme is a simple rsync algorithm implementation based on Tridgell A., "Efficient Algorithms for Sorting and Synchronization", 1999. Main features of this implementation are simplicity of use, speed and robustness. Rsyncme uses implementations of list, queue and hashtable based on Linux kernel code of list and [hash](http://lxr.free-electrons.com/source/include/linux/hashtable.h).
 Project is in alpha version as of now, while we are heading to first beta release 0.2.0.
 
 
