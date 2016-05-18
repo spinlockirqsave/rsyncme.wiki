@@ -85,3 +85,5 @@ Piotr Gregor < piotrek.gregor at gmail.com >
 ### Want to help?
 
 [gofundme.com/rsyncme](https://www.gofundme.com/rsyncme)
+
+![osi_logo.png](https://bitbucket.org/repo/5rMo5j/images/605948641-osi_logo.png)
