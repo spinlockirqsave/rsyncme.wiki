@@ -86,4 +86,4 @@ Piotr Gregor < piotrek.gregor at gmail.com >
 
 [gofundme.com/rsyncme](https://www.gofundme.com/rsyncme)
 
-![](https://bitbucket.org/repo/5rMo5j/images/3562642089-osi_logo_1.png https://opensource.org)
+![align right](https://bitbucket.org/repo/5rMo5j/images/3562642089-osi_logo_1.png https://opensource.org)
