@@ -88,4 +88,4 @@ Piotr Gregor < piotrek.gregor at gmail.com >
 
 ![osi_logo_1.png](https://bitbucket.org/repo/5rMo5j/images/3562642089-osi_logo_1.png)
 
-![https://opensource.org|osi_logo_1.png]
+![https://opensource.org|https://bitbucket.org/repo/5rMo5j/images/3562642089-osi_logo_1.png]
