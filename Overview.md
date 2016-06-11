@@ -44,7 +44,7 @@ version     description
 In simplest form
 
 ```
-$ git clone --recursive https://piotrgregor@bitbucket.org/piotrgregor/rsyncme.git
+$ git clone --recursive https://bitbucket.org/piotrgregor/rsyncme.git
 $ cd rsyncme/src
 $ make
 
