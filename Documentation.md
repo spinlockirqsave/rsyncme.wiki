@@ -1,4 +1,4 @@
-![rsyncme.jpg](https://bitbucket.org/repo/5rMo5j/images/4089753180-rsyncme.jpg)
+
 
 #rsyncme **UML** diagrams#
 
