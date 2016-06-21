@@ -48,7 +48,7 @@ $ make
 
 + OPTIONAL
 To run all test suites (tests depend on cmocka, which depends on cmake, so be sure to have them installed first, run
-    sh install_cmocka.sh cmocka
+    bash install_cmocka.sh cmocka
 or read README for detailed instructions):
 
 $ make test
