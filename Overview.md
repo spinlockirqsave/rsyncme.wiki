@@ -1,5 +1,4 @@
 
-
 # rsyncme
 
 rsyncme is a simple rsync algorithm implementation based on Tridgell A., "Efficient Algorithms for Sorting and Synchronization", 1999. Main features of this implementation are simplicity of use, speed and robustness. Rsyncme uses [twlist](https://github.com/spinlockirqsave/twlist) implementations of list, queue and hashtable based on Linux kernel code of [list](http://lxr.free-electrons.com/source/include/linux/list.h) and [hash](http://lxr.free-electrons.com/source/include/linux/hashtable.h).
@@ -49,6 +48,7 @@ $ cd rsyncme/src
 $ make
 
 + OPTIONAL
+To run all test suites (tests depend on cmocka, which depends on cmake, so be sure to have them installed first):
 
 $ make test
 $ make test-check
