@@ -1,7 +1,7 @@
 # rsyncme
 
 rsyncme is a simple rsync algorithm implementation based on Tridgell A., "Efficient Algorithms for Sorting and Synchronization", 1999. Main features of this implementation are simplicity of use, speed and robustness. Rsyncme uses [twlist](https://github.com/spinlockirqsave/twlist) implementations of list, queue and hashtable based on Linux kernel code of [list](http://lxr.free-electrons.com/source/include/linux/list.h) and [hash](http://lxr.free-electrons.com/source/include/linux/hashtable.h).
-Project is in alpha version as of now, having local synchronization ready. After it is thoroughly tested, we switch to 0.1.3 version in which remote synchronization will be completed. 0.2.0 will be the first beta release of rsyncme.
+Project is in alpha version as of now, having local synchronization implemented. After it is thoroughly tested, we switch to 0.1.3 version in which remote synchronization will be completed. 0.2.0 will be the first beta release of rsyncme.
 
 
 
