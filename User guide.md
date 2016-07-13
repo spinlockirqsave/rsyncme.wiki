@@ -1,4 +1,4 @@
-USAGE OF rsyncme
+##USAGE OF rsyncme
 
 Content
 
@@ -119,7 +119,7 @@ as @x after this is done, and @x is unchanged.
 The basic command will create sychronized version of @y with the same name
 and in the same location, but this can be changed with -z and/or --leave option.
 
-4.1 OPTIONS
+###4.1 OPTIONS
 
 4.1.1 -z OPTION
 
