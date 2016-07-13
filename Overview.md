@@ -1,7 +1,7 @@
 # rsyncme
 
-rsyncme is a simple rsync algorithm implementation based on Tridgell A., "Efficient Algorithms for Sorting and Synchronization", 1999. Main features of this implementation are simplicity of use, speed and robustness. Rsyncme uses [twlist](https://github.com/spinlockirqsave/twlist) implementations of list, queue and hashtable based on Linux kernel code of [list](http://lxr.free-electrons.com/source/include/linux/list.h) and [hash](http://lxr.free-electrons.com/source/include/linux/hashtable.h).
-Project is in alpha version as of now, having local synchronization implemented. After it is thoroughly tested, we switch to 0.1.3 version in which remote synchronization will be completed. 0.2.0 will be the first beta release of rsyncme.
+rsyncme is open source tool for easy and efficient synchronization of remote data. It is simple implementation of rsync algorithm for synchronization of files without sending redundant data. It is based on Tridgell A., "Efficient Algorithms for Sorting and Synchronization", 1999. Rsyncme uses [twlist](https://github.com/spinlockirqsave/twlist) implementations of list, queue and hashtable based on Linux kernel code of [list](http://lxr.free-electrons.com/source/include/linux/list.h) and [hash](http://lxr.free-electrons.com/source/include/linux/hashtable.h).
+Project is in the version 0.1.2, having local synchronization ready. We are steady heading to first beta release 0.2.0.
 
 
 
@@ -11,11 +11,11 @@ Project is in alpha version as of now, having local synchronization implemented.
 
 version     description
 
+
 0.1.1       Added cmocka support for testing.
 
-0.1.2       Current version is 0.1.2. The main goal to complete in this version
-            is local synchronization. After this is implemented and white-box tested then it is
-            possible to implement remote synchronization in version 0.1.3.
+0.1.2       Current version is 0.1.2. Added local synchronization.
+            We are finalizing white box testing.
 
 0.1.3       Remote synchronization.
 
@@ -43,20 +43,22 @@ In simplest form
 
 ```
 $ git clone --recursive https://bitbucket.org/piotrgregor/rsyncme.git
-$ cd rsyncme/src
+$ cd rsyncme
+$ bash install_deps.sh cmocka
+$ cd src
 $ make
 
 + OPTIONAL
-To run all test suites (tests depend on cmocka, which depends on cmake, so be sure to have them installed first, run
-    bash install_cmocka.sh cmocka
-or read README for detailed instructions):
-
 $ make test
 $ make test-check
 
 ```
 Please read the [README](https://bitbucket.org/piotrgregor/rsyncme/overview) file for details.
 
+
+## Usage
+
+Please read the USER_GUIDE.txt.
 
 
 ## Online documentation
