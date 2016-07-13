@@ -58,7 +58,7 @@ Please read the [README](https://bitbucket.org/piotrgregor/rsyncme/overview) fil
 
 ## Usage
 
-Please read the USER_GUIDE.txt.
+Please read [user guide](https://bitbucket.org/piotrgregor/rsyncme/wiki/User%20guide) online or inspect USER_GUIDE.txt.
 
 
 ## Online documentation
