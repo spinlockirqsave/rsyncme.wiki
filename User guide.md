@@ -76,6 +76,10 @@ copying of 8704 bytes.
 
 ##3. OPTIONS
 
+
+```
+#!c
+
 push        Set up @ x as source of changes, @ y as result/output.
 pull        Set up @ y as source of changes, @ x as result/output.
 -x          The name of source of changes (if push, see -y if pull)
@@ -99,6 +103,8 @@ pull        Set up @ y as source of changes, @ x as result/output.
             point before the limit is reached and delta reference to matching
             block is just to be senti (or the EOF is reached), then already
             accumulated bytes are sent immediately.
+```
+
 
 
 ##4. LOCAL SYNCHRONIZATION
