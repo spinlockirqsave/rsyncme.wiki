@@ -1,15 +1,25 @@
 USAGE OF rsyncme
 
 Content
+
 1. OVERVIEW
+
 2. EXAMPLE
+
 3. OPTIONS
+
 4. LOCAL SYNCHRONIZATION
+
     4.1 OPTIONS
+
     4.1.1 -z OPTION
+
     4.1.2 --leave OPTION
+
     4.1.3 -l OPTION
+
 5. REMOTE SYNCHRONIZATION
+
 
 
 ##1. OVERVIEW
