@@ -57,10 +57,12 @@ calc2.ods to be same as just changed calc1.ods. You can do it with push command:
 
     Local push.
 
-    method : DELTA_RECONSTRUCTION (block [512])
+    method      : DELTA_RECONSTRUCTION (block [512])
+    bytes       : [15744] (by raw [7040], by refs [8704])
+    deltas      : [31] (raw [14], refs [17])
+    time        : real [0.002247]s, cpu [0.003514]s
+    bandwidth   : [7.007268]MB/s
 
-    bytes  : [15348] (by raw [6644], by refs [8704])
-    deltas : [31] (raw [14], refs [17])
     OK.
 ```
 
