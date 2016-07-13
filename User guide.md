@@ -65,25 +65,25 @@ calc2.ods to be same as just changed calc1.ods. You can do it with push command:
 ```
 
 
-It can be read from the output that source file @x is 15348 bytes and delta
+It can be read from the output that source file @ x is 15348 bytes and delta
 reconstruction procedure has been used as synchronization method (as opposed
 to copying of bytes). This method has resulted in 31 delta elements being
 created. 14 of them contained raw bytes, while 17 contained references
-to matching blocks found in old version of file (@y) and reused (no copying
+to matching blocks found in old version of file (@ y) and reused (no copying
 involved). As a result 6444 bytes from new file has been used, avoiding
 copying of 8704 bytes.
 
 
 ##3. OPTIONS
 
-push        Set up @x as source of changes, @y as result/output.
-pull        Set up @y as source of changes, @x as result/output.
+push        Set up @ x as source of changes, @ y as result/output.
+pull        Set up @ y as source of changes, @ x as result/output.
 -x          The name of source of changes (if push, see -y if pull)
--y          The name of target to be synchronized to be same as @x, it is
+-y          The name of target to be synchronized to be same as @ x, it is
             reference file (if push, see -x if pull).
 -z          The new name of target.
---leave     Will leave reference file unchanged, producing output as @z.
---force     Will create @y if it doesn't exist.
+--leave     Will leave reference file unchanged, producing output as @ z.
+--force     Will create @ y if it doesn't exist.
 --version   Will output version of program.
 --help      Will print short help information.
 -l          The size of block used in synchronization algorithm [in bytes].
@@ -95,7 +95,7 @@ pull        Set up @y as source of changes, @x as result/output.
             if there is less than this to be processed.
 -s          Send threshold [in bytes]. This determines the maximum size
             of delta raw element. Bytes will be queued up to this number
-            if the match is not found in @y. If the match is found at some
+            if the match is not found in @ y. If the match is found at some
             point before the limit is reached and delta reference to matching
             block is just to be senti (or the EOF is reached), then already
             accumulated bytes are sent immediately.
@@ -104,19 +104,19 @@ pull        Set up @y as source of changes, @x as result/output.
 ##4. LOCAL SYNCHRONIZATION
 
 If the -i option is not given in the command, that means this is local sync.
-The basic command to synchronize file @x and file @y on the same machine is
+The basic command to synchronize file @ x and file @ y on the same machine is
 
 
 ```
 #!c
 
-    rsyncme push -x @x -y @y
+    rsyncme push -x @ x -y @ y
 ```
 
 
-This command will synchronize file @y with @x, that is @y will be the same
-as @x after this is done, and @x is unchanged.
-The basic command will create sychronized version of @y with the same name
+This command will synchronize file @ y with @ x, that is @ y will be the same
+as @ x after this is done, and @ x is unchanged.
+The basic command will create sychronized version of @ y with the same name
 and in the same location, but this can be changed with -z and/or --leave option.
 
 ###4.1 OPTIONS
@@ -131,7 +131,7 @@ and in the same location, but this can be changed with -z and/or --leave option.
 ```
 
 
-This will output new version of @y as @z, i.e. @y becomes @z.
+This will output new version of @ y as @ z, i.e. @ y becomes @ z.
 
 4.1.2 --leave OPTION
 
@@ -143,7 +143,7 @@ This will output new version of @y as @z, i.e. @y becomes @z.
 ```
 
 
-will work as 2.1.2 but @y file will not be deleted.
+will work as 2.1.2 but @ y file will not be deleted.
 
 4.1.3 -l OPTION
 
