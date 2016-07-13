@@ -77,20 +77,24 @@ copying of 8704 bytes.
 ##3. OPTIONS
 
 
-push        Set up @ x as source of changes, @ y as result/output.
 
-pull        Set up @ y as source of changes, @ x as result/output.
+```
+#!c
+
+push        Set up @x as source of changes, @y as result/output.
+
+pull        Set up @y as source of changes, @x as result/output.
 
 -x          The name of source of changes (if push, see -y if pull)
 
--y          The name of target to be synchronized to be same as @ x, it is
+-y          The name of target to be synchronized to be same as @x, it is
             reference file (if push, see -x if pull).
 
 -z          The new name of target.
 
---leave     Will leave reference file unchanged, producing output as @ z.
+--leave     Will leave reference file unchanged, producing output as @z.
 
---force     Will create @ y if it doesn't exist.
+--force     Will create @y if it doesn't exist.
 
 --version   Will output version of program.
 
@@ -108,10 +112,12 @@ pull        Set up @ y as source of changes, @ x as result/output.
 
 -s          Send threshold [in bytes]. This determines the maximum size
             of delta raw element. Bytes will be queued up to this number
-            if the match is not found in @ y. If the match is found at some
+            if the match is not found in @y. If the match is found at some
             point before the limit is reached and delta reference to matching
             block is just to be senti (or the EOF is reached), then already
             accumulated bytes are sent immediately.
+```
+
 
 
 
