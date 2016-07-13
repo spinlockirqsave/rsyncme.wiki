@@ -77,33 +77,41 @@ copying of 8704 bytes.
 ##3. OPTIONS
 
 
-```
-#!c
-
 push        Set up @ x as source of changes, @ y as result/output.
+
 pull        Set up @ y as source of changes, @ x as result/output.
+
 -x          The name of source of changes (if push, see -y if pull)
+
 -y          The name of target to be synchronized to be same as @ x, it is
             reference file (if push, see -x if pull).
+
 -z          The new name of target.
+
 --leave     Will leave reference file unchanged, producing output as @ z.
+
 --force     Will create @ y if it doesn't exist.
+
 --version   Will output version of program.
+
 --help      Will print short help information.
+
 -l          The size of block used in synchronization algorithm [in bytes].
             Default used is 512.
+
 -a          Copy all threshold [in bytes]. The file will be sent as raw bytes
             if it's size is less than this.
+
 -t          Copy tail threashold [in bytes]. Bytes will be sent litearally
             instead of performing rolling match algorithm
             if there is less than this to be processed.
+
 -s          Send threshold [in bytes]. This determines the maximum size
             of delta raw element. Bytes will be queued up to this number
             if the match is not found in @ y. If the match is found at some
             point before the limit is reached and delta reference to matching
             block is just to be senti (or the EOF is reached), then already
             accumulated bytes are sent immediately.
-```
 
 
 
@@ -116,7 +124,7 @@ The basic command to synchronize file @ x and file @ y on the same machine is
 ```
 #!c
 
-    rsyncme push -x @ x -y @ y
+    rsyncme push -x @x -y @y
 ```
 
 
