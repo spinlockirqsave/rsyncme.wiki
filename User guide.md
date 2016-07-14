@@ -50,7 +50,7 @@ has been changed in this example). You now wish to synchronize
 calc2.ods to be same as just changed calc1.ods. You can do it with push command:
 
 ```
-#!c
+#!bash
 
 
     $ rsyncme push -x ~/Documents/calc1.ods -y ~/Documents/calc2.ods
@@ -81,7 +81,7 @@ copying of 8704 bytes.
 
 
 ```
-#!c
+#!bash
 
 push        Set up @x as source of changes, @y as result/output.
 
@@ -130,7 +130,7 @@ The basic command to synchronize file @ x and file @ y on the same machine is
 
 
 ```
-#!c
+#!bash
 
     rsyncme push -x @x -y @y
 ```
@@ -147,7 +147,7 @@ and in the same location, but this can be changed with -z and/or --leave option.
 
 
 ```
-#!c
+#!bash
 
     rsyncme push -x @x -y @y -z @z
 ```
@@ -158,7 +158,7 @@ This will output new version of @ y as @ z, i.e. @ y becomes @ z.
 4.1.2 --leave OPTION
 
 ```
-#!c
+#!bash
 
 
     rsyncme push -x @x -y @y -z @z --leave
@@ -170,7 +170,7 @@ will work as 2.1.2 but @ y file will not be deleted.
 4.1.3 -l OPTION
 
 ```
-#!c
+#!bash
 
 
     rsyncme push -x @x -y @y -l block_size
@@ -185,7 +185,7 @@ Example:
 
 
 ```
-#!c
+#!bash
 
     rsyncme push -x @x -y @y -l 16
 ```
