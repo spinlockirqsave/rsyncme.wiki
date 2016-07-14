@@ -67,11 +67,11 @@ calc2.ods to be same as just changed calc1.ods. You can do it with push command:
 ```
 
 
-It can be read from the output that source file @x is 15744 bytes and delta
+It can be read from the output that source file @ x is 15744 bytes and delta
 reconstruction procedure has been used as synchronization method (as opposed
 to copying of bytes). This method has resulted in 31 delta elements being
 created. 14 of them contained raw bytes, while 17 contained references
-to matching blocks found in old version of file (@y) and reused (no copying
+to matching blocks found in old version of file (@ y) and reused (no copying
 involved). As a result 7040 bytes from new file has been used, avoiding
 copying of 8704 bytes (which have been copied from referenced file).
 
