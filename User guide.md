@@ -30,7 +30,7 @@ of all commands using rsyncme, -x and -y options necessarily followed
 by file names, for example
 
 ```
-#!c
+#!bash
 
 
     rsyncme push -x @x -y @y
