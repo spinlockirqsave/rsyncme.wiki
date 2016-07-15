@@ -81,7 +81,7 @@ copying of 8704 bytes (which have been copied from referenced file).
 
 
 ```
-#!bash
+#!text
 
 push        Set up @x as source of changes, @y as result/output.
 
