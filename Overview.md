@@ -4,6 +4,10 @@ rsyncme is open source tool for easy and efficient synchronization of remote dat
 Project is in the version 0.1.2, having local synchronization ready. We are steady heading to first beta release 0.2.0.
 
 
+## Development process
+
+We believe that continuous integration process applied to rsyncme in form of diverse kind of unit tests being executed after each commit will enable us to deliver truely bug free software. Therefore we automatically build all images of our software on each commit and execute all test suites on built binaries.
+
 
 ## Roadmap
 
@@ -19,15 +23,17 @@ version     description
 
 0.1.3       Remote synchronization.
 
-0.1.4       White-box testing of 0.1.3.
+0.1.4       Testing of 0.1.3 (white box testing).
 
-0.1.5       Regression testing.
+0.1.5       GUI
 
-0.1.6       Integration testing.
+0.1.6       Testing.
 
 ...
 
 0.2.0       First beta release.
+
+...
 
 ...
 
