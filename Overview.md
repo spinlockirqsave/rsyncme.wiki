@@ -74,8 +74,8 @@ Please read [user guide](https://bitbucket.org/piotrgregor/rsyncme/wiki/User%20g
 
 ## Quick links
 
-
-Project website: [https://bitbucket.org/piotrgregor/rsyncme](https://bitbucket.org/piotrgregor/rsyncme)
+Website: [http://rsyncme.org](http://rsyncme.org)
+Development: [https://bitbucket.org/piotrgregor/rsyncme](https://bitbucket.org/piotrgregor/rsyncme)
 
 
 Mirror: [https://github.com/spinlockirqsave/rsyncme/wiki](https://github.com/spinlockirqsave/rsyncme/wiki)
