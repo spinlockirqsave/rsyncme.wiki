@@ -71,9 +71,10 @@ It can be read from the output that source file @ x is 15744 bytes and delta
 reconstruction procedure has been used as synchronization method (as opposed
 to copying of bytes). This method has resulted in 31 delta elements being
 created. 14 of them contained raw bytes, while 17 contained references
-to matching blocks found in old version of file (@ y) and reused (no copying
-involved). As a result 7040 bytes from new file has been used, avoiding
-copying of 8704 bytes (which have been copied from referenced file).
+to matching blocks found in old version of file (@ y) and reused 
+(these bytes wouldn't be send across the link if it was remote synchronization). 
+As a result 7040 bytes from new file have been used, while 8704 bytes have been
+copied from referenced file).
 
 
 ##3. OPTIONS
@@ -116,7 +117,7 @@ pull        Set up @y as source of changes, @x as result/output.
             of delta raw element. Bytes will be queued up to this number
             if the match is not found in @y. If the match is found at some
             point before the limit is reached and delta reference to matching
-            block is just to be senti (or the EOF is reached), then already
+            block is just to be sent (or the EOF is reached), then already
             accumulated bytes are sent immediately.
 ```
 

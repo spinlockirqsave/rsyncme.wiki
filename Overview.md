@@ -6,7 +6,7 @@ Project is in the version 0.1.2, having local synchronization ready. We are stea
 
 ## Development process
 
-We believe that continuous integration process applied to rsyncme in form of diverse kind of unit tests being executed after each commit will enable us to deliver truely bug free software. Therefore we automatically build all images of our software on each commit and execute all test suites on built binaries.
+We automatically build all images of our software on each commit and execute all test suites on built binaries to assert there is no place for unexpected monsters. 
 
 
 ## Roadmap
@@ -75,8 +75,8 @@ Please read [user guide](https://bitbucket.org/piotrgregor/rsyncme/wiki/User%20g
 ## Quick links
 
 Website: [http://rsyncme.org](http://rsyncme.org)
-Development: [https://bitbucket.org/piotrgregor/rsyncme](https://bitbucket.org/piotrgregor/rsyncme)
 
+Development: [https://bitbucket.org/piotrgregor/rsyncme](https://bitbucket.org/piotrgregor/rsyncme)
 
 Mirror: [https://github.com/spinlockirqsave/rsyncme/wiki](https://github.com/spinlockirqsave/rsyncme/wiki)
 
