@@ -43,7 +43,7 @@ version     description
 
 
 
-## Download, build, install
+## Download, build, install (Debian/Ubuntu)
 
 In simplest form
 
