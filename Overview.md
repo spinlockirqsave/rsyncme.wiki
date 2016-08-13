@@ -83,15 +83,15 @@ Mirror: [https://github.com/spinlockirqsave/rsyncme/wiki](https://github.com/spi
 
 ### Notes
 
-Should you have any questions about this project, any needs or suggestions of improvements, please do let me know by sending an email to <piotrek.gregor at gmail.com> and prefixing topic with 'rsyncme'. I am always more than happy to get this feedback.
+Should you have any questions about this project, please do let us know by sending an email to <info@rsyncme.org>.
 
 
 ### Author
 
-Piotr Gregor < piotrek.gregor at gmail.com >
+Piotr Gregor < piotrgregor@rsyncme.org >
 
 
-### Want to help?
+### Would you like to help?
 
 [gofundme.com/rsyncme](https://www.gofundme.com/rsyncme)
 
