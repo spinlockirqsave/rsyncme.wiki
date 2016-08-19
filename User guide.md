@@ -18,6 +18,10 @@ Content
 
     4.1.3 -l OPTION
 
+    4.1.4 -t OPTION
+
+    4.1.5 -a OPTION
+
 5. REMOTE SYNCHRONIZATION
 
 
@@ -175,7 +179,7 @@ This will output new version of @ y as @ z, i.e. @ y becomes @ z.
 ```
 
 
-will work as 2.1.2 but @ y file will not be deleted.
+will work as 4.1.1 but @ y file will not be deleted nor changed - it is left intact.
 
 4.1.3 -l OPTION
 
@@ -203,6 +207,59 @@ Example:
 
 This will use 16 bytes as synchronization block size.
 
+4.1.4 -t OPTION
+
+```
+#!bash
+
+
+    rsyncme push -x @x -y @y -t number_of_bytes
+```
+
+
+Copy tail threshold sets up the number of bytes at the end of file that will
+be sent literally, as a raw data, straight away - without searching for a match
+in hashtable of checksums. If there is less or equal number of bytes to process,
+copy tail threshold is fired and bytes are sent literally - rolling procedure
+is interrupted and ended. The copy tail threshold can't be 0, therefore if set
+explicitly - this must be positive value. If this threshold is less than copy
+all threshold - copy all threshold is fired and all bytes are sent literally.
+If this value is equal to copy all threshold, copy tail threshold is fired
+to the same effect - all bytes are used literally. 
+Example:
+
+
+```
+    rsyncme push -x @x -y @y -t 80
+```
+
+
+
+This will use 80 bytes as copy tail threshold.
+
+4.1.5 -a OPTION
+
+```
+#!bash
+
+
+    rsyncme push -x @x -y @y -a number_of_bytes
+```
+
+
+Copy all threshold sets up the trigger on the file size to be sent literally.
+If the file size is less than this value or is equal and copy tail thrreshold
+is equal to it - then whole file is sent as raw data. 
+Example:
+
+
+```
+    rsyncme push -x @x -y @y -a 80
+```
+
+
+This will use 80 bytes as copy all threshold. All files of sizes less than 80 bytes
+are sent straight away, skipping the rolling checksum procedure.
 
 ##5. REMOTE SYNCHRONIZATION
 
