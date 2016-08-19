@@ -63,7 +63,12 @@ Please read [user guide](https://bitbucket.org/piotrgregor/rsyncme/wiki/User%20g
 
 ## Online documentation
 
-[doc](https://bitbucket.org/piotrgregor/rsyncme/wiki/Documentation)
+[docs](https://bitbucket.org/piotrgregor/rsyncme/wiki/Documentation)
+
+
+## Test coverage documentation
+
+[tables](https://docs.google.com/spreadsheets/d/1VCK1KnOqGaKzcwOAwpLw-OFUOD10mZpGbKj2v17YUCk/edit?usp=sharing)
 
 
 ## Quick links
