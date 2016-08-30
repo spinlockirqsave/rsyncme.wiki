@@ -1,7 +1,7 @@
 # rsyncme
 
 rsyncme is open source tool for easy and efficient synchronization of remote data. It is simple implementation of rsync algorithm for synchronization of files without sending redundant data. It is based on Tridgell A., "Efficient Algorithms for Sorting and Synchronization", 1999. Rsyncme uses [twlist](https://github.com/spinlockirqsave/twlist) implementations of list, queue and hashtable based on Linux kernel code of [list](http://lxr.free-electrons.com/source/include/linux/list.h) and [hash](http://lxr.free-electrons.com/source/include/linux/hashtable.h).
-Project is in the version 0.1.2, having local synchronization ready. We are steady heading to first beta release of commandline and daemon in 0.2.0.
+Project is now targeting version 0.1.3, having implemented local synchronization in version 0.1.2. Thus, we are steady heading to first beta release of commandline and daemon in 0.2.0.
 
 
 ## Development process
@@ -17,9 +17,8 @@ version     description
 
 
 0.1.1       Added cmocka support for testing.
-0.1.2       Current version is 0.1.2. Added local synchronization.
-            We are finalizing testing of local sync.
-0.1.3       Remote synchronization.
+0.1.2       Added local synchronization.
+0.1.3       Remote synchronization.         <-- Current target version
 0.1.4       Shared library.
 ...
 0.2.0       First beta release.
@@ -92,6 +91,8 @@ Piotr Gregor < piotrgregor@rsyncme.org >
 
 ### Would you like to help?
 
+If you are a developer and would like to help writing this software, please send an email to piotrgregor@rsyncme.org.
+If you would like to support the project in financial terms, then please go to:
 [gofundme.com/rsyncme](https://www.gofundme.com/rsyncme)
 
 ![](https://bitbucket.org/repo/5rMo5j/images/3562642089-osi_logo_1.png https://opensource.org)
