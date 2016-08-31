@@ -6,7 +6,9 @@ Project is now targeting version 0.1.3, having implemented local synchronization
 
 ## Development process
 
-We automatically build all images of our software on each commit and execute all test suites on built binaries to assert there is no place for unexpected monsters. 
+We automatically build all images of our software on each commit and execute all test suites on built binaries to assert there is no place for unexpected monsters. Some people call this CI or continuous integration.
+Each time the commit is made, input to our test suites is randomly generated and all tests run on this new, randomized data. This increases our confidence in software correctness or we are forced to change our beliefs.
+Anyway, it is better to know the truth than to live in ignorance.
 
 
 ## Roadmap
@@ -50,6 +52,13 @@ $ make
 $ make test
 $ make test-check
 $ sudo make install
+
+Git repository:
+    git clone --recursive https://bitbucket.org/piotrgregor/rsyncme.git
+Binary packages:
+    https://bitbucket.org/piotrgregor/rsyncme/downloads?tab=downloads
+Versions:
+    https://bitbucket.org/piotrgregor/rsyncme/downloads?tab=tags
 
 ```
 Please read the [README](https://bitbucket.org/piotrgregor/rsyncme/overview) file for details.
