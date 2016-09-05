@@ -6,6 +6,8 @@
 
 [--> local push](https://s3-us-west-2.amazonaws.com/rsyncme/doc/uml/push_local.activity.violet.html)
 
+[--> remote push](https://s3-us-west-2.amazonaws.com/rsyncme/doc/uml/push_remote.activity.violet.html)
+
 ## Sequence diagrams ##
 
 [--> remote push](https://s3-us-west-2.amazonaws.com/rsyncme/doc/uml/push_remote.seq.violet.html)
