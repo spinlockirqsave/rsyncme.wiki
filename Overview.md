@@ -42,7 +42,7 @@ version     description
 In simplest form
 
 ```
-$ git clone --recursive https://bitbucket.org/piotrgregor/rsyncme.git
+$ git clone --recursive https://bitbucket.org/rsyncme/rsyncme.git
 $ cd rsyncme
 $ bash install_deps.sh cmocka
 $ cd src
@@ -54,24 +54,24 @@ $ make test-check
 $ sudo make install
 
 Git repository:
-    git clone --recursive https://bitbucket.org/piotrgregor/rsyncme.git
+    git clone --recursive https://bitbucket.org/rsyncmedev/rsyncme.git
 Binary packages:
-    https://bitbucket.org/piotrgregor/rsyncme/downloads?tab=downloads
+    https://bitbucket.org/rsyncmedev/rsyncme/downloads?tab=downloads
 Versions:
-    https://bitbucket.org/piotrgregor/rsyncme/downloads?tab=tags
+    https://bitbucket.org/rsyncmedev/rsyncme/downloads?tab=tags
 
 ```
-Please read the [README](https://bitbucket.org/piotrgregor/rsyncme/overview) file for details.
+Please read the [README](https://bitbucket.org/rsyncmedev/rsyncme/overview) file for details.
 
 
 ## Usage
 
-Please read [user guide](https://bitbucket.org/piotrgregor/rsyncme/wiki/User%20guide) online or inspect USER_GUIDE.txt.
+Please read [user guide](https://bitbucket.org/rsyncmedev/rsyncme/wiki/User%20guide) online or inspect USER_GUIDE.txt.
 
 
 ## Online documentation
 
-[docs](https://bitbucket.org/piotrgregor/rsyncme/wiki/Documentation)
+[docs](https://bitbucket.org/rsyncmedev/rsyncme/wiki/Documentation)
 
 
 ## Test coverage documentation
@@ -83,7 +83,7 @@ Please read [user guide](https://bitbucket.org/piotrgregor/rsyncme/wiki/User%20g
 
 Website: [http://rsyncme.org](http://rsyncme.org)
 
-Development: [https://bitbucket.org/piotrgregor/rsyncme](https://bitbucket.org/piotrgregor/rsyncme)
+Development: [https://bitbucket.org/rsyncmedev/rsyncme](https://bitbucket.org/rsyncemdev/rsyncme)
 
 Mirror: [https://github.com/spinlockirqsave/rsyncme/wiki](https://github.com/spinlockirqsave/rsyncme/wiki)
 
